@@ -1,0 +1,63 @@
+[2026-05-01 08:00:00.001] INFO server - Server listening on port 8080
+[2026-05-01 08:05:10.234] INFO server - Accepted connection from 192.168.1.50
+[2026-05-01 08:15:20.456] INFO server - Accepted connection from 192.168.1.51
+[2026-05-01 08:30:30.678] INFO server - Connection pool: 5 active
+[2026-05-01 08:45:40.890] INFO server - Health check: OK
+
+[2026-05-01 09:00:00.123] INFO server - New hour started
+[2026-05-01 09:10:10.345] INFO server - Accepted connection from 192.168.1.52
+[2026-05-01 09:20:20.567] WARNING server - High CPU usage detected: 75%
+[2026-05-01 09:30:30.789] INFO server - Load balancer health check passed
+[2026-05-01 09:40:40.901] INFO server - Connection pool: 8 active
+
+[2026-05-01 10:00:00.234] INFO server - Traffic monitoring active
+[2026-05-01 10:10:10.456] INFO server - Accepted connection from 192.168.1.53
+[2026-05-01 10:20:20.678] INFO server - SSL handshake successful
+[2026-05-01 10:30:30.890] ERROR server - Socket timeout: connection reset by peer
+[2026-05-01 10:40:40.123] INFO server - Connection reopened
+
+[2026-05-01 11:00:00.345] INFO server - Load increased
+[2026-05-01 11:05:10.567] ERROR server - Connection refused from 10.0.0.100
+[2026-05-01 11:06:20.789] ERROR server - Connection refused from 10.0.0.101
+[2026-05-01 11:07:30.901] ERROR server - Connection refused from 10.0.0.102
+[2026-05-01 11:08:40.234] ERROR server - Connection refused from 10.0.0.103
+[2026-05-01 11:09:50.456] ERROR server - Connection refused from 10.0.0.104
+[2026-05-01 11:10:00.678] ERROR server - Port 8080 is already in use
+[2026-05-01 11:11:10.890] ERROR server - Failed to bind to address
+[2026-05-01 11:12:20.123] ERROR server - Server restart required
+[2026-05-01 11:15:30.345] WARNING server - Memory usage: 85%
+[2026-05-01 11:20:40.567] WARNING server - Memory usage: 90%
+[2026-05-01 11:25:50.789] WARNING server - Memory usage: 92%
+[2026-05-01 11:30:00.901] INFO server - Server restart initiated
+[2026-05-01 11:45:10.234] INFO server - Server restarted successfully
+
+[2026-05-01 12:00:00.456] INFO server - Normal operations
+[2026-05-01 12:15:10.678] INFO server - Connection pool: 3 active
+[2026-05-01 12:30:20.890] INFO server - CPU usage: 35%
+[2026-05-01 12:45:30.123] INFO server - Memory usage: 45%
+
+[2026-05-01 13:00:00.345] INFO server - Afternoon monitoring
+[2026-05-01 13:10:10.567] INFO server - Accepted connection from 192.168.1.54
+[2026-05-01 13:20:20.789] INFO server - WebSocket connection established
+[2026-05-01 13:30:30.901] INFO server - Graceful shutdown test passed
+[2026-05-01 13:40:40.234] INFO server - All connections healthy
+
+[2026-05-01 14:00:00.456] INFO server - Peak traffic hour
+[2026-05-01 14:05:10.678] WARNING server - Connection backlog increasing
+[2026-05-01 14:10:20.890] WARNING server - Connection backlog increasing
+[2026-05-01 14:15:30.123] ERROR server - Too many open connections
+[2026-05-01 14:16:40.345] ERROR server - Too many open connections
+[2026-05-01 14:17:50.567] ERROR server - Too many open connections
+[2026-05-01 14:18:00.789] ERROR server - Too many open connections
+[2026-05-01 14:19:10.901] ERROR server - Too many open connections
+[2026-05-01 14:20:20.234] WARNING server - Request queue full
+[2026-05-01 14:25:30.456] WARNING server - Request queue full
+[2026-05-01 14:30:40.678] WARNING server - Request queue full
+[2026-05-01 14:35:50.890] WARNING server - Request queue full
+[2026-05-01 14:40:00.123] WARNING server - Load shedding activated
+[2026-05-01 14:45:10.345] INFO server - Traffic subsided
+
+[2026-05-01 15:00:00.567] INFO server - End of peak hour
+[2026-05-01 15:15:10.789] INFO server - Connection pool cleared
+[2026-05-01 15:30:20.901] INFO server - Server stats logged
+[2026-05-01 15:45:30.234] INFO server - Daily maintenance started
